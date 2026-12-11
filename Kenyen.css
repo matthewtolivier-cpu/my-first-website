@@ -50,6 +50,26 @@ img{
 
 }
 
+.home-button {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #06f8a8;
+    color: #1b2924;
+    font-weight: 700;
+    line-height: 1.4;
+    text-decoration: none;
+}
+
+.home-button:hover,
+.home-button:focus-visible {
+    background-color: #ffffff;
+}
+
+.home-button:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+
 
 
 /* Typography styling */
